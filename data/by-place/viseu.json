@@ -642,18 +642,29 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-12-01T00:54Z",
+  "read_at": "2026-12-01T07:39Z",
   "by": "place.viseu@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "ETAR de Galifonge reforça sustentabilidade ambiental em Viseu",
-   "url": "https://www.diarioviseu.pt/2026/11/30/etar-de-galifonge-reforca-sustentabilidade-ambiental-em-viseu/?utm_source=rss&utm_medium=rss&utm_campaign=etar-de-galifonge-reforca-sustentabilidade-ambiental-em-viseu",
-   "source": "Diário de Viseu",
-   "date": "2026-11-30",
-   "read_at": "2026-12-01T00:43:54Z",
+   "title": "Viseu: Município investe 1,2 milhões de euros na requalificação de quatro unidades de saúde",
+   "url": "https://estacaodiariajornal.sapo.pt/viseu-municipio-investe-12-milhoes-de-euros-na-requalificacao-de-quatro-unidades-de-saude/",
+   "source": "Estação Diária Edição Jornal",
+   "date": "2026-12-01",
+   "read_at": "2026-12-01T07:28:08Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Viseu: Município investe 1,2 milhões de euros na requalificação de quatro unidades de saúde",
+    "url": "https://estacaodiariajornal.sapo.pt/viseu-municipio-investe-12-milhoes-de-euros-na-requalificacao-de-quatro-unidades-de-saude/",
+    "published": "2026-12-01T07:27Z",
+    "source": "Estação Diária Edição Jornal",
+    "source_site": "https://estacaodiariajornal.sapo.pt",
+    "feed": "https://estacaodiariajornal.sapo.pt/feed/",
+    "read_at": "2026-12-01T07:28:08Z",
+    "mentions_place": true,
+    "date": "2026-12-01"
+   },
    {
     "title": "Guterres alerta para aumento dos riscos nucleares no mundo",
     "url": "https://www.diarioviseu.pt/2026/11/30/guterres-alerta-para-aumento-dos-riscos-nucleares-no-mundo/?utm_source=rss&utm_medium=rss&utm_campaign=guterres-alerta-para-aumento-dos-riscos-nucleares-no-mundo",
@@ -661,7 +672,7 @@
     "source": "Diário de Viseu",
     "source_site": "https://www.diarioviseu.pt",
     "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-12-01T00:43:54Z",
+    "read_at": "2026-12-01T07:28:06Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -672,7 +683,7 @@
     "source": "Diário de Viseu",
     "source_site": "https://www.diarioviseu.pt",
     "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-12-01T00:43:54Z",
+    "read_at": "2026-12-01T07:28:06Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -683,7 +694,7 @@
     "source": "Diário de Viseu",
     "source_site": "https://www.diarioviseu.pt",
     "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-12-01T00:43:54Z",
+    "read_at": "2026-12-01T07:28:06Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -694,7 +705,7 @@
     "source": "Diário de Viseu",
     "source_site": "https://www.diarioviseu.pt",
     "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-12-01T00:43:54Z",
+    "read_at": "2026-12-01T07:28:06Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -705,7 +716,7 @@
     "source": "Viseu Now",
     "source_site": "https://viseunow.pt/",
     "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-12-01T00:44:17Z",
+    "read_at": "2026-12-01T07:28:28Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -716,7 +727,7 @@
     "source": "Diário de Viseu",
     "source_site": "https://www.diarioviseu.pt",
     "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-12-01T00:43:54Z",
+    "read_at": "2026-12-01T07:28:06Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -727,7 +738,7 @@
     "source": "Diário de Viseu",
     "source_site": "https://www.diarioviseu.pt",
     "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-12-01T00:43:54Z",
+    "read_at": "2026-12-01T07:28:06Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -738,7 +749,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-12-01T00:40:27Z",
+    "read_at": "2026-12-01T07:24:40Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -749,7 +760,7 @@
     "source": "Viseu Now",
     "source_site": "https://viseunow.pt/",
     "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-12-01T00:44:17Z",
+    "read_at": "2026-12-01T07:28:28Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -760,7 +771,7 @@
     "source": "Viseu Now",
     "source_site": "https://viseunow.pt/",
     "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-12-01T00:44:17Z",
+    "read_at": "2026-12-01T07:28:28Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -771,7 +782,7 @@
     "source": "Estação Diária Edição Jornal",
     "source_site": "https://estacaodiariajornal.sapo.pt",
     "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:43:57Z",
+    "read_at": "2026-12-01T07:28:08Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -782,7 +793,7 @@
     "source": "Viseu Now",
     "source_site": "https://viseunow.pt/",
     "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-12-01T00:44:17Z",
+    "read_at": "2026-12-01T07:28:28Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -793,7 +804,7 @@
     "source": "Estação Diária Edição Jornal",
     "source_site": "https://estacaodiariajornal.sapo.pt",
     "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:43:57Z",
+    "read_at": "2026-12-01T07:28:08Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -804,7 +815,7 @@
     "source": "Estação Diária Edição Jornal",
     "source_site": "https://estacaodiariajornal.sapo.pt",
     "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:43:57Z",
+    "read_at": "2026-12-01T07:28:08Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -815,7 +826,7 @@
     "source": "Estação Diária Edição Jornal",
     "source_site": "https://estacaodiariajornal.sapo.pt",
     "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:43:57Z",
+    "read_at": "2026-12-01T07:28:08Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -826,7 +837,7 @@
     "source": "Viseu Now",
     "source_site": "https://viseunow.pt/",
     "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-12-01T00:44:17Z",
+    "read_at": "2026-12-01T07:28:28Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -837,18 +848,7 @@
     "source": "Estação Diária Edição Jornal",
     "source_site": "https://estacaodiariajornal.sapo.pt",
     "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:43:57Z",
-    "mentions_place": false,
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Mangualde e Nelas: Barragem de Girabolhos garante contrapartidas na energia e acessibilidades",
-    "url": "https://estacaodiariajornal.sapo.pt/barragem-de-girabolhos-garante-contrapartidas-na-energia-e-acessibilidades/",
-    "published": "2026-11-30T15:24Z",
-    "source": "Estação Diária Edição Jornal",
-    "source_site": "https://estacaodiariajornal.sapo.pt",
-    "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:43:57Z",
+    "read_at": "2026-12-01T07:28:08Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -859,7 +859,7 @@
     "source": "Viseu Now",
     "source_site": "https://viseunow.pt/",
     "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-12-01T00:44:17Z",
+    "read_at": "2026-12-01T07:28:28Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -870,7 +870,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-12-01T00:43:59Z",
+    "read_at": "2026-12-01T07:28:10Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -881,7 +881,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-12-01T00:43:59Z",
+    "read_at": "2026-12-01T07:28:10Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -892,7 +892,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-12-01T00:43:59Z",
+    "read_at": "2026-12-01T07:28:10Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -903,7 +903,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-12-01T00:43:59Z",
+    "read_at": "2026-12-01T07:28:10Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -914,7 +914,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-12-01T00:43:59Z",
+    "read_at": "2026-12-01T07:28:10Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -925,7 +925,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-12-01T00:43:59Z",
+    "read_at": "2026-12-01T07:28:10Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -936,7 +936,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-12-01T00:40:27Z",
+    "read_at": "2026-12-01T07:24:40Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -947,7 +947,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-12-01T00:40:27Z",
+    "read_at": "2026-12-01T07:24:40Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -958,7 +958,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-12-01T00:40:27Z",
+    "read_at": "2026-12-01T07:24:40Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -969,7 +969,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-12-01T00:40:27Z",
+    "read_at": "2026-12-01T07:24:40Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -980,7 +980,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-12-01T00:40:27Z",
+    "read_at": "2026-12-01T07:24:40Z",
     "mentions_place": false,
     "date": "2026-11-27"
    }
